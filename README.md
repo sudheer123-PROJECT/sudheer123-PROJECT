@@ -23,6 +23,14 @@ Built a FastAPI and MySQL backend for a fashion storefront with inventory manage
 
 Built a Windows-oriented app that helps repair staff find customer records, track repairs, and record laptop and charger handovers. It uses FastAPI, React, and Excel storage.
 
+```mermaid
+flowchart LR
+    Intake[Record customer and device] --> Repair[Track repair]
+    Repair --> Handover[Record device return]
+    Intake --> Records[(Excel records)]
+    Handover --> Records
+```
+
 ### [JWT Authentication API](https://github.com/sudheer123-PROJECT/hashingpassword-jwt-techniques)
 
 Built registration, login, and protected profile endpoints with FastAPI and SQLite. The demo uses Argon2 for password hashing and signed JWTs for access.
