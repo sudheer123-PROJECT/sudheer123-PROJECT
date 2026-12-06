@@ -38,3 +38,7 @@ flowchart LR
 ### [JWT Authentication API](https://github.com/sudheer123-PROJECT/hashingpassword-jwt-techniques)
 
 Built registration, login, and protected profile endpoints with FastAPI and SQLite. The demo uses Argon2 for password hashing and signed JWTs for access.
+
+| Login | Registration |
+| --- | --- |
+| ![JWT login screen](https://github.com/user-attachments/assets/a863697e-b1c2-49b2-bc1d-8afa89a8fd72) | ![JWT registration screen](https://github.com/user-attachments/assets/585e1349-c836-4af7-955e-a53455bb48e0) |
