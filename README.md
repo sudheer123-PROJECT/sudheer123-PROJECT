@@ -17,6 +17,8 @@ Built a FastAPI and MySQL backend for a fashion storefront with inventory manage
 
 **Verification:** The [local release checklist](https://github.com/sudheer123-PROJECT/e-commerce-/blob/main/docs/RELEASE_CHECKLIST.md) records 155 passing backend, frontend, and browser tests. See the [API contract](https://github.com/sudheer123-PROJECT/e-commerce-/blob/main/docs/API_CONTRACT.md) for endpoints and request flows.
 
+[![StyleHub storefront design preview](https://raw.githubusercontent.com/sudheer123-PROJECT/e-commerce-/main/docs/references/StyleHub%20E-Commerce%20UI%20Showcase.png)](https://github.com/sudheer123-PROJECT/e-commerce-)
+
 ### [Laptop Service Center](https://github.com/sudheer123-PROJECT/laptop-service-center)
 
 Built a Windows-oriented app that helps repair staff find customer records, track repairs, and record laptop and charger handovers. It uses FastAPI, React, and Excel storage.
