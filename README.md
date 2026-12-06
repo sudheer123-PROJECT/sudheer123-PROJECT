@@ -1,15 +1,26 @@
-# Putti Sudheer
+<h1 align="center">Putti Sudheer</h1>
+<p align="center"><strong>Python Backend Developer</strong> · MCA 2026 · Bengaluru, India</p>
 
-**Python Backend Developer · MCA 2026 · Bengaluru, India**
+I build REST APIs with **Python, FastAPI, and SQL**. My projects cover authentication, database migrations, and API testing. I’m open to entry-level backend roles in Bengaluru.
 
-I build REST APIs with Python, FastAPI, and SQL. My projects cover JWT authentication, role-based access, database migrations, and backend testing.
+## Technical skills
 
-## Featured projects
+- **Backend:** Python, FastAPI, REST APIs, Pydantic
+- **Data:** SQL, MySQL, SQLite, SQLAlchemy, Alembic
+- **Authentication and testing:** JWT, Argon2, pytest
 
-| Project | What I built | Stack |
-| --- | --- | --- |
-| [StyleHub](https://github.com/sudheer123-PROJECT/e-commerce-) | Fashion e-commerce app with inventory management, order tracking, and mock checkout. The local release checklist records 155 passing tests across backend, frontend, and browser suites. | FastAPI, React, MySQL, SQLAlchemy, Alembic |
-| [Laptop Service Center](https://github.com/sudheer123-PROJECT/laptop-service-center) | Windows-oriented app for recording repairs, searching customer records, and tracking laptop and charger handovers. | FastAPI, React, OpenPyXL |
-| [JWT Authentication](https://github.com/sudheer123-PROJECT/hashingpassword-jwt-techniques) | Authentication demo with user registration, Argon2 password hashing, JWT login, and protected profile endpoints. | FastAPI, SQLite, SQLAlchemy |
+## Featured work
 
-**Open to entry-level Python backend roles in Bengaluru.**
+### [StyleHub · E-commerce](https://github.com/sudheer123-PROJECT/e-commerce-)
+
+Built a FastAPI and MySQL backend for a fashion storefront with inventory management, order tracking, and mock checkout. Customer and admin accounts use role-based access.
+
+**Verification:** The [local release checklist](https://github.com/sudheer123-PROJECT/e-commerce-/blob/main/docs/RELEASE_CHECKLIST.md) records 155 passing backend, frontend, and browser tests. See the [API contract](https://github.com/sudheer123-PROJECT/e-commerce-/blob/main/docs/API_CONTRACT.md) for endpoints and request flows.
+
+### [Laptop Service Center](https://github.com/sudheer123-PROJECT/laptop-service-center)
+
+Built a Windows-oriented app that helps repair staff find customer records, track repairs, and record laptop and charger handovers. It uses FastAPI, React, and Excel storage.
+
+### [JWT Authentication API](https://github.com/sudheer123-PROJECT/hashingpassword-jwt-techniques)
+
+Built registration, login, and protected profile endpoints with FastAPI and SQLite. The demo uses Argon2 for password hashing and signed JWTs for access.
