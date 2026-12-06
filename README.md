@@ -31,6 +31,10 @@ flowchart LR
     Handover --> Records
 ```
 
+| Dashboard | Add Customer |
+| --- | --- |
+| ![Laptop Service Center dashboard](https://github.com/user-attachments/assets/ae9325eb-10ff-4666-b478-a9687536b4d5) | ![Laptop Service Center Add Customer form](https://github.com/user-attachments/assets/b3ec059f-60a5-41c0-891c-3794b98d863c) |
+
 ### [JWT Authentication API](https://github.com/sudheer123-PROJECT/hashingpassword-jwt-techniques)
 
 Built registration, login, and protected profile endpoints with FastAPI and SQLite. The demo uses Argon2 for password hashing and signed JWTs for access.
